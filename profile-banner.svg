@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+  <title id="title">Software development, data and machine learning</title>
+  <desc id="desc">A personal GitHub profile banner for korpusenk</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#17243A"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#DCE6F8" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="480" rx="30" fill="url(#background)"/>
+  <rect width="1600" height="480" rx="30" fill="url(#grid)"/>
+  <circle cx="1280" cy="210" r="430" fill="url(#glow)"/>
+  <path d="M0 400C300 330 520 470 820 380S1260 300 1600 360" fill="none" stroke="#60A5FA" stroke-opacity=".17" stroke-width="2"/>
+  <path d="M0 426C300 356 520 496 820 406S1260 326 1600 386" fill="none" stroke="#A78BFA" stroke-opacity=".12" stroke-width="2"/>
+
+  <rect x="96" y="92" width="10" height="282" rx="5" fill="url(#accent)"/>
+  <text x="145" y="135" fill="#93C5FD" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="5">GITHUB  /  KORPUSENK</text>
+  <text x="140" y="230" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="1">SOFTWARE DEVELOPMENT</text>
+  <text x="144" y="292" fill="#D6E2F2" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="500">DATA  ·  MACHINE LEARNING</text>
+  <rect x="145" y="338" width="490" height="3" rx="1.5" fill="url(#accent)" opacity=".8"/>
+  <text x="145" y="382" fill="#AFC0D6" font-family="Arial, Helvetica, sans-serif" font-size="21">Python  ·  Java  ·  SQL  ·  Computer Vision</text>
+
+  <g transform="translate(1030 76)">
+    <rect x="20" y="25" width="410" height="292" rx="26" fill="#111C2E" stroke="#8AB4F8" stroke-opacity=".25" stroke-width="2"/>
+    <rect x="48" y="54" width="354" height="42" rx="12" fill="#1C2C44"/>
+    <circle cx="72" cy="75" r="6" fill="#38BDF8"/>
+    <circle cx="94" cy="75" r="6" fill="#A78BFA" opacity=".8"/>
+    <circle cx="116" cy="75" r="6" fill="#93C5FD" opacity=".6"/>
+    <path d="M82 150l-30 30 30 30M140 150l30 30-30 30" fill="none" stroke="#7DD3FC" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M205 140l-32 82" fill="none" stroke="#C4B5FD" stroke-width="9" stroke-linecap="round"/>
+    <rect x="230" y="135" width="130" height="13" rx="6.5" fill="#93C5FD" opacity=".8"/>
+    <rect x="230" y="168" width="96" height="10" rx="5" fill="#A78BFA" opacity=".65"/>
+    <rect x="230" y="198" width="145" height="10" rx="5" fill="#93C5FD" opacity=".42"/>
+    <rect x="52" y="255" width="348" height="36" rx="10" fill="#60A5FA" fill-opacity=".12"/>
+    <path d="M74 273h150" stroke="#7DD3FC" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="360" cy="273" r="7" fill="#A78BFA"/>
+  </g>
+
+  <circle cx="1490" cy="88" r="9" fill="#60A5FA" opacity=".8"/>
+  <circle cx="1458" cy="120" r="5" fill="#A78BFA" opacity=".7"/>
+  <circle cx="1512" cy="142" r="4" fill="#93C5FD" opacity=".6"/>
+</svg>
