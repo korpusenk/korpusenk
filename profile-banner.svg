@@ -1,28 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
-  <title id="title">Korpusenk — software development, data and machine learning</title>
-  <desc id="desc">Monochrome geometric GitHub profile banner</desc>
+  <title id="title">korpusenk — software, data and applied machine learning</title>
+  <desc id="desc">Modern monochrome geometric identity for a software developer profile</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090909"/><stop offset="1" stop-color="#191919"/></linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".035" stroke-width="1"/></pattern>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#AFAFAF" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101112"/><stop offset="1" stop-color="#292b2e"/></linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f8f7"/><stop offset="1" stop-color="#aeb0b2"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".08"/></pattern>
   </defs>
-  <rect width="1600" height="420" rx="24" fill="url(#bg)"/><rect width="1600" height="420" rx="24" fill="url(#grid)"/>
-  <rect x="88" y="74" width="6" height="272" rx="3" fill="#FFFFFF"/>
-  <text x="126" y="116" fill="#CFCFCF" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="4">GITHUB PROFILE</text>
-  <text x="122" y="202" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="1">KORPUSENK</text>
-  <text x="126" y="252" fill="#D5D5D5" font-family="Arial, Helvetica, sans-serif" font-size="27">Software development · Data · Machine learning</text>
-  <line x1="124" y1="292" x2="720" y2="292" stroke="url(#line)" stroke-width="2"/>
-  <text x="124" y="334" fill="#A8A8A8" font-family="Arial, Helvetica, sans-serif" font-size="20">Python · Java · SQL · Computer Vision</text>
-  <g transform="translate(1030 46)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="238" cy="164" r="132" stroke="#FFFFFF" stroke-opacity=".17" stroke-width="2"/>
-    <circle cx="238" cy="164" r="96" stroke="#BDBDBD" stroke-opacity=".18" stroke-width="2" stroke-dasharray="7 11"/>
-    <rect x="28" y="80" width="152" height="152" rx="20" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="2"/>
-    <path d="M70 128l-27 28 27 28M132 128l27 28-27 28" stroke="#FFFFFF" stroke-width="5"/>
-    <path d="M105 118l-18 77" stroke="#BDBDBD" stroke-width="5"/>
-    <rect x="196" y="115" width="198" height="98" rx="18" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="2"/>
-    <path d="M222 147h144M222 174h104M222 199h126" stroke="#FFFFFF" stroke-width="7" opacity=".8"/>
-    <path d="M422 70l25 25M447 70l-25 25" stroke="#D8D8D8" stroke-width="3"/>
-    <circle cx="420" cy="262" r="11" stroke="#D8D8D8" stroke-width="2"/>
-    <circle cx="468" cy="116" r="5" fill="#FFFFFF" stroke="none"/>
+  <rect width="1600" height="420" fill="#ececeb"/>
+  <path d="M0 0H1010L790 420H0Z" fill="url(#dark)"/>
+  <path d="M0 0H1010L790 420H0Z" fill="url(#grid)"/>
+  <path d="M1010 0H1600V420H790Z" fill="#e5e5e3"/>
+  <path d="M1190 0H1600V420H950Z" fill="#d0d1d0"/>
+  <path d="M1390 0H1600V420H1160Z" fill="url(#silver)"/>
+  <path d="M1050 420L1370 0h110L1160 420Z" fill="#202224"/>
+  <path d="M1250 420L1570 0h30v145L1370 420Z" fill="#55585b"/>
+  <path d="M1050 0V420M1090 0V420" stroke="#fff" stroke-opacity=".22"/>
+  <g fill="#f7f7f6" font-family="Inter,Arial,Helvetica,sans-serif">
+    <text x="92" y="94" font-size="18" letter-spacing="5" opacity=".65">KORPUSENK / ENGINEERING PROFILE</text>
+    <text x="88" y="218" font-size="76" font-weight="700" letter-spacing="-2">Build with</text>
+    <text x="88" y="302" font-size="76" font-weight="700" letter-spacing="-2">clarity.</text>
+    <text x="92" y="358" font-size="22" opacity=".72">Software development  /  Applied ML  /  Computer Vision</text>
   </g>
+  <g fill="none" stroke="#17191b" stroke-width="2" opacity=".65">
+    <circle cx="1370" cy="210" r="118"/><circle cx="1370" cy="210" r="78"/>
+    <path d="M1252 210h236M1370 92v236M1286 126l168 168M1454 126l-168 168"/>
+    <rect x="1170" y="56" width="400" height="308"/>
+  </g>
+  <path d="M1190 210h360" stroke="#17191b" stroke-width="1" opacity=".35"/>
+  <circle cx="1370" cy="210" r="8" fill="#17191b"/>
 </svg>
