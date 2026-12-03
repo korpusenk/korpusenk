@@ -1,77 +1,77 @@
 <p align="center">
-  <img src="profile-banner.svg" alt="Korpusenk — software development, applied machine learning and computer vision" width="100%">
+  <img src="profile-banner.svg" alt="Корпусенко — разработка ПО, анализ данных и машинное обучение" width="100%">
 </p>
 
-<h1 align="center">korpusenk <sub>/ wspidy</sub></h1>
+<h1 align="center">Корпусенко Алексей</h1>
 
 <p align="center">
-  Software development · Applied machine learning · Computer vision
+  Разработка программного обеспечения · Анализ данных · Машинное обучение
 </p>
 
 <p align="center">
-  <a href="https://github.com/korpusenk?tab=repositories">Repositories</a>
+  <a href="https://github.com/korpusenk?tab=repositories">Репозитории</a>
   &nbsp; / &nbsp;
-  <a href="https://github.com/korpusenk?tab=projects">Projects</a>
+  <a href="https://github.com/korpusenk?tab=projects">Проекты</a>
   &nbsp; / &nbsp;
   <a href="https://t.me/wspidy">Telegram</a>
 </p>
 
 ---
 
-## About
+## Обо мне
 
-I build practical software projects and explore how data and machine learning can solve real problems. My work includes computer-vision experiments, forecasting workflows, automation, and interactive applications.
+Изучаю разработку программного обеспечения, анализ данных и машинное обучение. Работаю над учебными и личными проектами: от Telegram-ботов и автоматизации до компьютерного зрения и прогнозирования.
 
-I value engineering that is:
+В работе ценю:
 
-- **Clear** — straightforward to understand and maintain.
-- **Reproducible** — backed by transparent data, setup steps, and results.
-- **Testable** — validated with meaningful checks.
-- **Practical** — focused on the problem, without unnecessary complexity.
+- **Понятность** — простую структуру и читаемый код.
+- **Воспроизводимость** — прозрачные данные, инструкции и результаты.
+- **Проверяемость** — тесты и обоснованные расчёты.
+- **Практичность** — решение задачи без лишней сложности.
 
-## Selected work
+## Избранные проекты
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/korpusenk/road-damage-detection">Road Damage Detection</a></strong>
-      <p>Computer-vision experiments for detecting road-surface defects in images and video.</p>
+      <strong><a href="https://github.com/korpusenk/road-damage-detection">Обнаружение дефектов дорог</a></strong>
+      <p>Эксперименты с компьютерным зрением для поиска повреждений дорожного покрытия на изображениях и видео.</p>
       <sub>Python · YOLO · RT-DETR · Faster R-CNN</sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/korpusenk/Train-project">Passenger Flow Forecasting</a></strong>
-      <p>Educational forecasting workflow with data preparation, model evaluation, and an interactive app.</p>
-      <sub>Python · Machine Learning · Streamlit</sub>
+      <strong><a href="https://github.com/korpusenk/Train-project">Прогноз пассажиропотока</a></strong>
+      <p>Учебный проект по подготовке данных, обучению модели прогнозирования и оценке результатов.</p>
+      <sub>Python · машинное обучение · Streamlit</sub>
     </td>
   </tr>
 </table>
 
-## Focus areas
+## Направления
 
-| Area | What I explore |
+| Направление | Чем занимаюсь |
 |---|---|
-| Computer vision | Detection, inference, model comparison |
-| Applied ML | Forecasting, evaluation, reproducible experiments |
-| Software engineering | Maintainable applications, automation, testing |
+| Компьютерное зрение | Распознавание объектов, инференс, сравнение моделей |
+| Машинное обучение | Прогнозирование, оценка моделей, эксперименты |
+| Разработка | Приложения, автоматизация, тестирование |
 
-## Tools
+## Инструменты
 
-**Languages** · Python · Java · SQL
+**Языки:** Python · Java · SQL
 
-**Data & ML** · PyTorch · scikit-learn · OpenCV · Streamlit
+**Данные и ML:** PyTorch · scikit-learn · OpenCV · Streamlit
 
-**Engineering** · Git · Docker · PostgreSQL
+**Разработка:** Git · Docker · PostgreSQL
 
-## How I work
+## Подход к работе
 
-1. Understand the problem and define clear acceptance criteria.
-2. Keep the implementation and project structure simple.
-3. Validate data, calculations, and model results.
-4. Test changes before integration.
-5. Document decisions and make results reproducible.
+1. Сначала разбираюсь в задаче и критериях готовности.
+2. Поддерживаю понятную структуру проекта.
+3. Проверяю данные, расчёты и результаты.
+4. Запускаю тесты перед объединением изменений.
+5. Документирую важные решения и инструкции.
 
 ---
 
 <p align="center">
-  <sub>Learn deliberately. Build clearly. Improve continuously.</sub>
+  <sub>Учусь, разрабатываю и постепенно улучшаю свои проекты.</sub>
 </p>
